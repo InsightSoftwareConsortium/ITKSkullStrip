@@ -87,7 +87,7 @@ namespace itk
  *    Engineering, page 2, Bern, April 2011..
  *
  * \ingroup SkullStrip
- * \ingroup Segmentation
+ * \ingroup ImageSegmentation
  */
 
 template <typename TImageType,
